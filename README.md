@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/capybara.png" width="160" alt="A capybara holding a phone">
+</p>
+
 # Aspersh Upadhyay
 
 **I build AI agents that act in the real world, and stop before anything that matters.**
