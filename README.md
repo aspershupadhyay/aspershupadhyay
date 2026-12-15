@@ -1,169 +1,63 @@
-<!-- ░░ aspershupadhyay :: profile.sys ░░ -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Aspersh Upadhyay. I build AI agents that act in the real world, and ask before they do anything that matters.">
+</picture>
 
-<div align="center">
+## Hi, I'm Aspersh
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f3d2e,100:00ff9c&height=190&section=header&text=ASPERSH%20UPADHYAY&fontSize=48&fontColor=00ff9c&fontAlignY=38&desc=independent%20developer%20%2F%2F%20AI%20tooling%20%2F%2F%20Delhi%2C%20IN&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+I build AI agents that act in the real world: on your phone, in Blender, in your gym log, on your desktop. Each one works over MCP, runs on hardware you own, and stops to ask before anything that sends, pays, posts or deletes.
 
-<a href="https://github.com/aspershupadhyay">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00FF9C&center=true&vCenter=true&width=640&lines=%3E+booting+aspersh.os+...;%3E+wiring+AI+agents+into+real+devices;%3E+shipping+MCP+servers+%7C+Kotlin+%7C+Rust+%7C+TS;%3E+status%3A+building.+always+building." alt="typing banner" />
-</a>
+I started as a data analyst. I stopped analysing systems and started building them.
 
-<br/>
+![Kotlin](https://img.shields.io/badge/Kotlin-24292f?style=flat-square&logo=kotlin&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-24292f?style=flat-square&logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-24292f?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-24292f?style=flat-square&logo=python&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-24292f?style=flat-square&logo=flutter&logoColor=white)
+![React](https://img.shields.io/badge/React-24292f?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-24292f?style=flat-square&logo=nextdotjs&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-24292f?style=flat-square&logo=electron&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-24292f?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-24292f?style=flat-square&logo=vercel&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-24292f?style=flat-square&logo=cloudflare&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-24292f?style=flat-square&logo=docker&logoColor=white)
 
-![Profile views](https://komarev.com/ghpvc/?username=aspershupadhyay&color=00ff9c&style=flat-square&label=SIGNALS+RECEIVED)
-![Location](https://img.shields.io/badge/node-Delhi%2C%20IN-0d1117?style=flat-square&logo=googlemaps&logoColor=00ff9c)
-![Mode](https://img.shields.io/badge/mode-solo%20builder-0d1117?style=flat-square&logo=gnubash&logoColor=00ff9c)
+## Shipped
 
-</div>
+These are public and working, with a download or a live site. Not demos.
 
----
+- **[Latch](https://github.com/aspershupadhyay/latch)** · let any AI app use your Android phone, on your terms. Claude, ChatGPT and Cursor can see the screen and tap, with per-app permissions, approval for Send and Pay, and a Stop button. No ADB, no laptop. Self-host on Vercel or Docker. [Website](https://aspershupadhyay.github.io/latch/) · [Android beta](https://github.com/aspershupadhyay/latch/releases/download/beta/latch-android.apk)
+- **[Reparc](https://aspershupadhyay.github.io/reparc/)** · a free gym and meal log for Android and iPhone. No account and no server, your records stay on your phone. An AI app can send workout and meal plans over MCP, and nothing is saved until you tap Approve. [Download](https://github.com/aspershupadhyay/reparc/releases/latest)
+- **[Creavia](https://github.com/aspershupadhyay/creavia)** · create, publish and grow. Voiceovers in your own voice, clean audio, subtitles, images, posts and analytics, on your own computer or your own cloud.
+- **[CreatorOS](https://aspershupadhyay.github.io/creatorOS/)** · a desktop content studio that researches a topic, writes the caption and designs the carousel. Posts made with it have reached 1.3M views on Instagram.
+- **[Blender MCP Relay](https://github.com/aspershupadhyay/blender-mcp)** · drive the Blender on your own computer from Claude, from anywhere. A private relay on your Vercel with GitHub sign-in, OAuth 2.1 for each app, and a pairing code for each Blender. Nothing on your computer listens for connections.
+- **[voicebox-gpu](https://github.com/aspershupadhyay/voicebox-gpu)** · expressive voiceover in your own cloned voice on a Colab GPU, driven from a dashboard or any MCP client. Four voice engines, 23 languages including Hindi, no length limits.
+- **[TasteBuilder](https://tastebuilder.vercel.app)** · an animated school for video taste. 36 lessons on attention, story arcs and platform signals, no editing software needed.
 
-```bash
-aspersh@dev:~$ whoami
-```
-```yaml
-name:      Aspersh Upadhyay
-role:      Independent developer & content creator
-base:      Delhi, India
-builds:    AI agents that touch real hardware, MCP servers, desktop apps, automation pipelines
-currently: Latch: letting AI assistants drive an Android phone, on the owner's terms
-studying:  MCA @ Indira Gandhi National Open University
-philosophy: "If an AI can reason about it, it should be able to act on it. Safely."
-```
+## Currently building
 
-```bash
-aspersh@dev:~$ ls ~/projects --flagship
-```
+- **Jarvis Desk** · an assistant that works on your Mac through real tools: files, terminal, browser, apps and an Android phone, all under your own permission rules. Moving from Swift to a Rust core with an Electron shell.
+- **[Bindle](https://github.com/aspershupadhyay/bindle)** · a calm, local-first app that carries your promises from life and work, so your head doesn't have to. Rust core, understands English and Hinglish, shared spaces locked end to end.
+- **Elite Engine** · canonical JSON to Figma: schema-first, multi-renderer, fully validated. Its public skill lets any LLM write designs for it: [elite-json-render-skills](https://github.com/aspershupadhyay/elite-json-render-skills).
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## How I build
 
-### 📱 [Latch](https://github.com/aspershupadhyay/latch)
-**Give any AI app hands on your Android phone.**
-Open-source MCP server + Android app. Claude, ChatGPT and Cursor can see the screen and tap — with per-app permissions, approval gates for *Send* and *Pay*, and a hard **Stop** button. No ADB, no laptop. Self-host on Vercel or Docker.
+- **The person stays in charge.** Agents ask before they send, pay, post or delete, and there is always a Stop button.
+- **Your data stays yours.** Local-first where it can be. When a server is needed, you host it.
+- **MCP first.** Tools that any AI app can use, not a lock-in to one assistant.
+- **Shipped means usable.** A download, a live site or a setup guide you can follow in five minutes.
 
-`Kotlin` `Jetpack Compose` `Rust` `MCP` `Vercel`
-<br/>[→ live site](https://aspershupadhyay.github.io/latch/)
+## Before this
 
-</td>
-<td width="50%" valign="top">
+Data analyst: Python, SQL, Power BI and Excel, with the Google Data Analytics certificate. Studying for an MCA at IGNOU. A few analyses are still public: [every stock on Groww, scraped](https://github.com/aspershupadhyay/Groww-Trading-Stock-Dataset), [Seoul bike rentals](https://github.com/aspershupadhyay/Seoul-Bike-Rental-Analysis) and a [SuperStore sales dashboard](https://github.com/aspershupadhyay/SuperStore-Sales-Analysis-Dashboard).
 
-### 🤖 [creatorOS](https://github.com/aspershupadhyay/creatorOS)
-**A content studio that runs itself.**
-Finds ideas, writes captions, designs visuals and assembles complete social posts — end to end, on autopilot.
+## Activity
 
-`TypeScript` `AI pipelines` `Automation`
-<br/>[→ live site](https://aspershupadhyay.github.io/creatorOS/)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aspershupadhyay/aspershupadhyay/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/aspershupadhyay/aspershupadhyay/output/github-snake.svg" width="100%" alt="Contribution graph being eaten by a snake">
+</picture>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+## Connect
 
-### 🎒 [Bindle](https://github.com/aspershupadhyay/bindle)
-**Carries everything that needs you.**
-Local-first promises, Life and Work modes, shared spaces.
-
-`Rust` `Local-first`
-
-</td>
-<td width="50%" valign="top">
-
-### 🧊 [blender-mcp](https://github.com/aspershupadhyay/blender-mcp)
-**Plugging Blender into the agent ecosystem** via the Model Context Protocol.
-
-`JavaScript` `MCP` `Vercel`
-<br/>[→ live](https://blender-mcp-coral.vercel.app)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 🏋️ [Reparc](https://github.com/aspershupadhyay/reparc-app)
-**Training app for building an aesthetic physique.** Cross-platform, built with Flutter. `Dart` `Flutter` — [→ live](https://aspershupadhyay.github.io/reparc-app/)
-
-</td>
-</tr>
-</table>
-
-```bash
-aspersh@dev:~$ cat stack.json
-```
-
-<div align="center">
-
-**// languages**
-<br/>
-<img src="https://skillicons.dev/icons?i=kotlin,rust,ts,js,python,dart&theme=dark" />
-
-**// frameworks & runtimes**
-<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,electron,flutter,fastapi,astro,nodejs&theme=dark" />
-
-**// infra, data & tooling**
-<br/>
-<img src="https://skillicons.dev/icons?i=vercel,docker,supabase,postgres,git,linux,androidstudio,figma&theme=dark" />
-
-**// AI layer**
-<br/>
-![MCP](https://img.shields.io/badge/Model_Context_Protocol-0d1117?style=for-the-badge&logo=anthropic&logoColor=00ff9c)
-![Claude](https://img.shields.io/badge/Claude-0d1117?style=for-the-badge&logo=claude&logoColor=00ff9c)
-![Agents](https://img.shields.io/badge/Agentic_AI-0d1117?style=for-the-badge&logo=probot&logoColor=00ff9c)
-![Playwright](https://img.shields.io/badge/Playwright-0d1117?style=for-the-badge&logo=playwright&logoColor=00ff9c)
-
-</div>
-
-```bash
-aspersh@dev:~$ ./lang-meter --source=all-repos --exclude=legacy-notebooks
-```
-```text
-TypeScript   ██████████░░░░░░░░░░░░░░░  38.2%
-Rust         ████░░░░░░░░░░░░░░░░░░░░░  16.7%
-Dart         ████░░░░░░░░░░░░░░░░░░░░░  14.9%
-Kotlin       ████░░░░░░░░░░░░░░░░░░░░░  14.2%
-Python       ██░░░░░░░░░░░░░░░░░░░░░░░   7.2%
-JavaScript   █░░░░░░░░░░░░░░░░░░░░░░░░   4.5%
-HTML / CSS   █░░░░░░░░░░░░░░░░░░░░░░░░   4.5%
-             [ snapshot: Oct 2026 · measured in bytes of code ]
-```
-
-```bash
-aspersh@dev:~$ ./telemetry --live
-```
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=aspershupadhyay&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9&ring_color=00ff9c&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aspershupadhyay&layout=compact&hide_border=true&bg_color=0d1117&title_color=00ff9c&text_color=c9d1d9&langs_count=8&hide=jupyter%20notebook,html,css" />
-
-<img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=aspershupadhyay&hide_border=true&background=0d1117&ring=00ff9c&fire=00ff9c&currStreakLabel=00ff9c&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=6e7681" />
-
-<img width="100%" src="https://raw.githubusercontent.com/aspershupadhyay/aspershupadhyay/output/github-snake-dark.svg" alt="contribution snake eating the commit grid" />
-
-</div>
-
-```bash
-aspersh@dev:~$ git log --reverse --oneline | head -3
-```
-```diff
-+ a1f0c2e  origin: data analyst — Python, SQL, Power BI, Excel (Google Data Analytics cert)
-+ 7b3e9d1  scraped every stock on Groww, ran Seoul bike-rental + SuperStore analyses
-+ e44a0ff  pivot: stopped analysing systems, started building them → AI agents, MCP, apps
-```
-
-```bash
-aspersh@dev:~$ ping aspersh
-```
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-aspershupadhyay-0d1117?style=for-the-badge&logo=github&logoColor=00ff9c)](https://github.com/aspershupadhyay)
-[![Latch](https://img.shields.io/badge/Try-Latch-0d1117?style=for-the-badge&logo=android&logoColor=00ff9c)](https://aspershupadhyay.github.io/latch/)
-
-<sub>`> connection open. PRs, ideas and collabs welcome.`</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,50:0f3d2e,100:0d1117&height=110&section=footer" width="100%" />
-
-</div>
+Building something with agents, MCP or Android? Open an issue or a discussion on [Latch](https://github.com/aspershupadhyay/latch/discussions), or find me on Instagram at [@catchtheerror](https://www.instagram.com/catchtheerror/). Pull requests and ideas are welcome.

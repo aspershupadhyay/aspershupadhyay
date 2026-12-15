@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Aspersh Upadhyay. I build AI agents that act in the real world.">
+  <style>
+    .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .ink { fill: #1F2328; }
+    .mute { fill: #59636E; }
+    .acc { fill: #BC4C00; }
+    .box { fill: none; stroke: #D0D7DE; stroke-width: 1.5; }
+    .wire { stroke: #AFB8C1; stroke-width: 1.5; fill: none; }
+  </style>
+
+  <rect x="1" y="1" width="1198" height="318" rx="14" fill="none" stroke="#D0D7DE" stroke-width="1.5"/>
+
+  <text x="56" y="76" class="mono mute" font-size="14" letter-spacing="2">DELHI, INDIA  ·  INDEPENDENT DEVELOPER</text>
+  <text x="54" y="146" class="sans ink" font-size="60" font-weight="700" letter-spacing="-1.5">Aspersh Upadhyay</text>
+  <rect x="56" y="168" width="48" height="3" class="acc"/>
+  <text x="56" y="210" class="sans ink" font-size="21">I build AI agents that act in the real world,</text>
+  <text x="56" y="240" class="sans mute" font-size="21">and ask before they do anything that matters.</text>
+  <text x="56" y="286" class="mono mute" font-size="13" letter-spacing="1">kotlin  ·  rust  ·  typescript  ·  mcp</text>
+
+  <rect x="780" y="62" width="360" height="52" rx="8" class="box"/>
+  <text x="960" y="94" class="sans ink" font-size="16" text-anchor="middle">Claude  ·  ChatGPT  ·  Cursor</text>
+
+  <path d="M960 114 V150 M840 150 H1080 M840 150 V172 M960 150 V172 M1080 150 V172" class="wire"/>
+  <circle cx="960" cy="132" r="4" class="acc"/>
+  <text x="974" y="137" class="mono mute" font-size="12">mcp · you approve</text>
+
+  <rect x="785" y="172" width="110" height="52" rx="8" class="box"/>
+  <rect x="905" y="172" width="110" height="52" rx="8" class="box"/>
+  <rect x="1025" y="172" width="110" height="52" rx="8" class="box"/>
+  <text x="840" y="204" class="sans ink" font-size="15" text-anchor="middle">phone</text>
+  <text x="960" y="204" class="sans ink" font-size="15" text-anchor="middle">Blender</text>
+  <text x="1080" y="204" class="sans ink" font-size="15" text-anchor="middle">gym log</text>
+  <text x="840" y="248" class="mono mute" font-size="12" text-anchor="middle">latch</text>
+  <text x="960" y="248" class="mono mute" font-size="12" text-anchor="middle">blender-mcp</text>
+  <text x="1080" y="248" class="mono mute" font-size="12" text-anchor="middle">reparc</text>
+</svg>

@@ -19,7 +19,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#00ff9c&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353
+            dist/github-snake.svg?color_snake=#bc4c00&color_dots=#ebedf0,#d0d7de,#afb8c1,#8c959f,#57606a
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#f0883e&color_dots=#161b22,#30363d,#484f58,#6e7681,#8b949e
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
